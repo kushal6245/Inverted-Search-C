@@ -1,0 +1,2 @@
+Microcontrollers are used in embedded systems.
+The cat is playing.

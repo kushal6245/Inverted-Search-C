@@ -1,0 +1,19 @@
+# Object files
+*.o
+
+# Executable files
+*.exe
+inverted_search
+
+# Compiler output
+errors.txt
+
+# Generated database files
+DatabaseFile.txt
+*.db
+
+# Debug files
+*.out
+
+# VS Code settings (optional)
+.vscode/

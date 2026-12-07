@@ -1,0 +1,3 @@
+The cat is running.
+Embedded C is powerful.
+The dog is sleeping.
